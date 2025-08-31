@@ -8,7 +8,7 @@ type Tamano = 'pequeno' | 'mediano' | 'grande';
 enum Estado {
   Pendiente = 'pendiente',
   Preparando = 'preparando',
-  Listo = 'pisto',
+  Listo = 'listo',
 }
 interface Pedido {
   id: number;
